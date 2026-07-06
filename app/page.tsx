@@ -39,7 +39,7 @@ export default function HomePage() {
                 ©{new Date().getFullYear()}
               </p>
             </div>
-            <h1 className="display-title mt-10 text-[17vw] sm:text-7xl lg:text-[6vw]">
+            <h1 className="display-title mt-10 text-[13vw] sm:text-7xl lg:text-[6vw]">
               Software
               <br />
               Engineer
